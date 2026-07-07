@@ -122,3 +122,21 @@ PORTYO/
 Mi portafolio en vivo:
 
 [Portafolio Personal](https://angixs-zz.github.io/Portafolio/)
+
+## Capturas de pantalla del proyecto
+
+### Inicio
+![Inicio](img/index.png)
+*Página principal donde se presenta mi perfil profesional y un mensaje de bienvenida.*
+
+### Resumen
+![Resumen](img/resumen.png)
+*Sección que detalla mi experiencia, educación y las habilidades técnicas que domino.*
+
+### Proyectos
+![Proyectos](img/proyectos.png)
+*Muestra de mis trabajos más recientes y proyectos académicos realizados.*
+
+### Contacto
+![Contacto](img/formulario.png)
+*Formulario interactivo para que puedan comunicarse conmigo fácilmente.*
